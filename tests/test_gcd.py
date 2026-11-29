@@ -22,7 +22,7 @@ from algorithms.gcd import gcd_iterative, gcd_recursive
     ],
 )
 def test_gcd(a, b, expected):
-    """Позитивные проверки функций нахождения НОД двух чисел"""
+    """Позитивные проверки функций нахождения НОД двух чисел."""
     assert gcd_iterative(a, b) == expected
     assert gcd_recursive(a, b) == expected
 
@@ -40,8 +40,8 @@ def test_gcd(a, b, expected):
         (5, False),
     ],
 )
-def test_gcd_fail(a, b):
-    """Негативные проверки функций нахождения НОД двух чисел"""
+def test_gcd_invalid_input(a, b):
+    """Негативные проверки функций нахождения НОД двух чисел при невалидных аргументах."""
     with pytest.raises(InvalidArgumentTypeError):
         gcd_iterative(a, b)
 
