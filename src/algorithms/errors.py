@@ -3,4 +3,8 @@ class AlgorithmError(Exception):
 
 
 class InvalidArgumentTypeError(AlgorithmError):
-    pass
+    """Передача невалидных аргументов в функцию."""
+
+
+class EmptyStackError(AlgorithmError):
+    """Операция над пустым стеком."""
