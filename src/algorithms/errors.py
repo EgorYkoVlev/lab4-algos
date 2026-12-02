@@ -3,7 +3,11 @@ class AlgorithmError(Exception):
 
 
 class InvalidArgumentTypeError(AlgorithmError):
-    """Передача невалидных аргументов в функцию."""
+    """Передача аргументов невалидных типов в функцию."""
+
+
+class InvalidArgumentValueError(AlgorithmError):
+    """Передача аргументов невалидных значений в функцию."""
 
 
 class EmptyStackError(AlgorithmError):
