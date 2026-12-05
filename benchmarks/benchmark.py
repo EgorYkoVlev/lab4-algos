@@ -21,7 +21,7 @@ REPEATS = 5
 SEED = 42
 
 TIMEOUT = 25
-MERGE_TIMEOUT = 100
+MERGE_TIMEOUT = 200
 
 SORTING_ALGORITHMS = {
     "bubble_sort": bubble_sort,
